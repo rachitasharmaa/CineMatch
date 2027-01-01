@@ -2,6 +2,10 @@
 import streamlit as st
 import pandas as pd
 from pathlib import Path
+from setup_data import prepare_data
+
+prepare_data()
+
 from improved_recommender import movies, recommend
 from movie_api import fetch_movie_details
 

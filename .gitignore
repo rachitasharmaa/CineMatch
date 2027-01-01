@@ -15,3 +15,6 @@ __pycache__/
 .vscode/
 .DS_Store
 Thumbs.db
+# Movie datasets and local backups
+data/
+data_backup/
