@@ -265,3 +265,16 @@ python -m streamlit run test_api.py
 ---
 
 Made for movie lovers ♡
+## Data Attribution
+
+Movie dataset sourced from The Movie Database (TMDB).
+
+This product uses TMDB data but is not endorsed
+or certified by TMDB.
+
+Additional movie metadata is provided by OMDb API.
+
+OMDb content is licensed under CC BY-NC 4.0.
+
+CineMatch is a non-commercial educational project
+developed for learning and portfolio demonstration.
