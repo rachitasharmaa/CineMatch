@@ -11,6 +11,19 @@ Built using Python, Natural Language Processing,
 scikit-learn and Streamlit, CineMatch combines machine
 learning techniques with an interactive user interface.
 
+## Live Deployment
+
+CineMatch is deployed using Streamlit Community Cloud.
+
+- Live application: https://cinematch-rachita.streamlit.app
+- Hosting platform: Streamlit Community Cloud
+- Python version: 3.14
+- Dataset preparation: Automated using KaggleHub
+- API credentials: Secured using Streamlit Secrets
+- Deployment status: Successfully deployed and functionally tested
+- Access: Private pending data usage permissions
+
+
 ## Features
 
 - Searchable catalogue of 4,803 movies
